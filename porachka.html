@@ -1,0 +1,132 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Поръчка</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:#111;
+    color:white;
+}
+
+header{
+    background:#1c1c1c;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+.form-box{
+    width:50%;
+    margin:auto;
+    background:#1e1e1e;
+    padding:30px;
+    margin-top:40px;
+    border-radius:10px;
+}
+
+input, select{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    background:gold;
+    padding:12px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:white;
+}
+
+footer{
+    background:#1c1c1c;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Формуляр за поръчка</h1>
+</header>
+
+<nav>
+    <a href="начало index.html">Начало</a>
+    <a href="продукти index.html">Продукти</a>
+    <a href="promo index.html">Промоции</a>
+    <a href="контакти index.html">Контакти</a>
+</nav>
+
+<div class="form-box">
+
+<form>
+
+<label>Име и фамилия:</label>
+<input type="text" required>
+
+<label>Телефон:</label>
+<input type="text" required>
+
+<label>Адрес за доставка:</label>
+<input type="text" required>
+
+<label>Избор на куриер:</label>
+<select>
+    <option>Еконт</option>
+    <option>Спиди</option>
+    <option>Box Now</option>
+</select>
+
+<label>Начин на плащане:</label>
+<select>
+    <option>Наложен платеж</option>
+    <option>Плащане с карта</option>
+    <option>Банков превод</option>
+</select>
+
+<button type="submit">Завърши поръчката</button>
+
+</form>
+
+</div>
+
+<footer>
+    <p>© 2026 Магазин за бижута</p>
+</footer>
+
+</body>
+</html>
+```

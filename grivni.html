@@ -1,0 +1,130 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Гривни</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#111;
+color:white;
+}
+
+header{
+background:#1a1a1a;
+padding:20px;
+text-align:center;
+border-bottom:2px solid gold;
+}
+
+nav{
+background:#222;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-size:18px;
+}
+
+nav a:hover{
+color:gold;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+padding:30px;
+}
+
+.product{
+background:#1e1e1e;
+padding:15px;
+border-radius:10px;
+text-align:center;
+}
+
+.product img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.price{
+color:gold;
+font-size:20px;
+}
+
+.buy-btn{
+background:gold;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+margin-top:10px;
+}
+
+footer{
+background:#1a1a1a;
+text-align:center;
+padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Гривни</h1>
+</header>
+
+<nav>
+<a href="начало index.html">Начало</a>
+<a href="продукти index.html">Продукти</a>
+<a href="promo index.html">Промоции</a>
+<a href="контакти index.html">Контакти</a>
+</nav>
+
+<section class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?q=80&w=800&auto=format&fit=crop">
+<h3>Сребърна гривна</h3>
+<p>Красив модерен модел.</p>
+<p class="price">65 лв.</p>
+<a href="porachka.html"><button class="buy-btn">🛒 Поръчай</button></a>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1535632787350-4e68ef0ac584?q=80&w=800&auto=format&fit=crop">
+<h3>Гривна със сърце</h3>
+<p>Нежен дизайн.</p>
+<p class="price">55 лв.</p>
+<a href="porachka.html"><button class="buy-btn">🛒 Поръчай</button></a>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?q=80&w=800&auto=format&fit=crop">
+<h3>Златна гривна</h3>
+<p>Луксозен модел.</p>
+<p class="price">110 лв.</p>
+<a href="porachka.html"><button class="buy-btn">🛒 Поръчай</button></a>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Магазин за бижута</p>
+</footer>
+
+</body>
+</html>
+
